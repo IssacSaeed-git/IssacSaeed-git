@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Issac
 
-<!--
-**IssacSaeed-git/IssacSaeed-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & AI student at Minia National University (2027). I build small systems end to end: embedded C on Arduino, machine learning in Python.
 
-Here are some ideas to get you started:
+**Things I've built**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Hardened Vault](https://github.com/IssacSaeed-git/hardened-vault/tree/main/hardened-vault)** — Arduino UNO keypad safe that checks the PIN and the rhythm it was typed in. C, EEPROM, I2C LCD, servo bolt. [Wiring diagram](https://github.com/IssacSaeed-git/hardened-vault/blob/main/docs/vault-wiring.png)
+- **[Smart Barrier System](https://github.com/IssacSaeed-git/hardened-vault/tree/main/smart-barrier)** — ultrasonic detection driving a servo barrier arm. [Wiring diagram](https://github.com/IssacSaeed-git/hardened-vault/blob/main/docs/barrier-wiring.png)
+- **SkillPath AI** (graduation project, in progress) — maps a student's completed courses to the skills a job role asks for and scores the gap.
+
+**Right now:** finishing my degree and looking for ML or embedded systems internships.
+
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/issac-saeed-63b0613b8/)
